@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>steal-a-brainrot-loader</AssemblyName>
+  </PropertyGroup>
+</Project>
+# gx55-d61a
+# cf24bn
