@@ -1,0 +1,10 @@
+name: sh-22ajf58165
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# sups-9e47
+# 7ahx7a
