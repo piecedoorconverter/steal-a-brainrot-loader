@@ -1,0 +1,8 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.cs linguist-language=csharp linguist-detectable=true
+*.lua linguist-language=Lua linguist-detectable=true
+*.rb linguist-language=Ruby linguist-detectable=true
+*.sh linguist-language=Shell linguist-detectable=true
+# x5bw-90b5
+# 5e3h2k
