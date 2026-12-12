@@ -1,0 +1,17 @@
+{
+  "build": "22aj-f58165",
+  "stack": [
+    "bash",
+    "csharp",
+    "lua",
+    "ruby"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 415,
+  "rev": "gd86-335f"
+}
+# sc9ymp
